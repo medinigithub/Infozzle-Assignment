@@ -1,0 +1,287 @@
+#navigationBar
+{
+    background-image: url('./images/Cam_233333331.png');
+    height: 100vh;
+    width: 100%;
+    background-size: cover;
+    background-position: center;
+    padding-top: 10px;
+}
+
+.navText
+{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding-top: 140px;
+    color: white;
+    font-size: 70px;
+}
+
+.navText2
+{
+   display: flex;
+   align-items: center;
+   justify-content: center;
+    color: white;
+    font-weight: normal;
+    font-size: 25px;
+}
+
+.paragraphs1
+{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    padding-top: 100px;
+    background-color: #F6F4EE;
+}
+.para2
+{
+    margin-bottom: 70px;
+}
+
+/* .masterPlan
+{
+    position: absolute;
+    left: 25px;
+    padding-top: 90px;
+}
+.masterPlan img{
+    height: 100vh;
+    width: 100%;
+}
+.masterPlan .legends
+{
+    height: 70vh;
+    width: 50%;
+    display: flex;
+    margin-left: 660px;
+    margin-bottom: 490px;
+}
+
+.amenities
+{
+    position: relative;
+    top: 1000px;
+} */
+
+.hero-wrapper {
+  position: relative; 
+  height: 20vh;
+  width: 100%;
+}
+
+.absolute-block {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+}
+
+#amenities
+{
+    margin-top: 30px;
+    
+}
+.accordian {
+    margin-top: 60px;
+    margin-left: 120px;
+  background-color: #ffffff;
+}
+#accordianRow
+{
+    margin-right: 260px;
+    margin-top: 10px;
+    width: 80%;
+}
+#accordionExample
+{
+    margin-top: 50px;
+    height: 100%;
+}
+
+.footer
+{
+    margin-top: 40px;
+    background-color: black;
+    color: white;
+    padding-top: 50px;
+}
+.footerButton
+{
+    margin-top: 50px;
+    border-radius: 20px;
+    padding: 10px;
+}
+
+.divider-line {
+  /* thickness, style (solid/dashed/dotted), color */
+  border-bottom: 2px solid #333333; 
+  
+  width: 100%; /* Adjust to make the line shorter or longer */
+  margin: 20px 0; /* Adds spacing above and below the line */
+}
+
+#container2
+{
+    padding-top: 70px;
+}
+.footerSection
+{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    /* padding-top: 40px; */
+}
+.footer a
+{
+    display: flex;
+   flex-direction: column;
+   margin-top: 20px;
+   cursor: pointer;
+}
+
+/* Fix: Converted selectors to lowercase to match HTML IDs */
+#relax, #recharge, #reconnect {
+  border-radius: 20px;
+  border: none;
+  padding: 10px;
+  width: 100px;
+  background-color: #f0f0f0; /* added default fallback background color */
+  transition: all 0.2s ease;
+}
+
+#relax:hover, #recharge:hover, #reconnect:hover,
+#relax.active, #recharge.active, #reconnect.active {
+  background-color: black;
+  color: white;
+}
+
+#recharge {
+  margin-right: 30px;
+  margin-left: 30px;
+}
+
+.slider-section
+{
+    margin-top: 600px;
+}
+/* The outer window that handles the horizontal scrolling layout */
+.custom-slider-window {
+  display: flex;
+  overflow-x: auto;          
+  scroll-snap-type: x mandatory; 
+  scroll-behavior: smooth;   
+  scrollbar-width: none;     
+  padding: 40px 0;
+  width: 100%;
+
+  /* --- CRITICAL FIX FOR CENTERING THE FIRST IMAGE --- 
+     This padding forces the first and last slides to sit 
+     perfectly in the dead center of the screen on load. */
+  padding-left: calc(20% - 20px);  
+  padding-right: calc(20% - 20px); 
+  box-sizing: border-box;
+}
+
+.custom-slider-window::-webkit-scrollbar {
+  display: none;             
+}
+
+/* Individual slide container layout */
+.custom-slide {
+  min-width: 60%;            /* Controls the width of the active center image */
+  margin: 0 20px;            /* Spacing between the cards */
+  scroll-snap-align: center; /* Tells the browser to lock this item in the center */
+  flex-shrink: 0;
+  
+  /* Inactive states (The side peeks) */
+  opacity: 0.4;
+  transform: scale(0.85);    /* Shrinks the side cards down */
+  transition: transform 0.4s ease, opacity 0.4s ease;
+}
+
+/* --- THE POP UP ACTIVE STATE --- */
+.custom-slide.active {
+  opacity: 1;                
+  transform: scale(1.05);    /* Pops the center image up larger, exactly like Figma */
+}
+
+.custom-slide img {
+  width: 100%;
+  height: 450px;         /* Sets a fixed uniform height for all images */
+  object-fit: cover;     /* Crops and scales messy images cleanly without stretching them */
+  object-position: center;
+}
+
+#amenitiesList
+{
+    margin-top: 50px;
+}
+#amenitiesImages
+{
+    display: block;
+    column-count: 2;    /* Forces exactly 2 columns */
+    column-gap: 16px;
+}
+
+#amenitiesImages img
+{
+    display: inline-block;
+    width: 100%;
+    margin-bottom: 16px; /* Vertical space between stacked images */
+    break-inside: avoid;
+}
+
+ .heading
+{
+    padding-top: 70px;
+}
+
+@media (max-width: 685px) 
+{
+    .navText2
+    {
+       display: flex;
+        align-items: center;
+        justify-content: center;
+        margin-left: -219px;
+    }
+
+    .g-3, .gy-3 {
+    font-size: 16px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: row;
+}
+
+.amenitiesButtons
+{
+    display: flex;
+    flex-direction: column;
+}
+}
+
+@media(max-width: 950px)
+{
+    .navText2
+    {
+       display: flex;
+        align-items: center;
+        justify-content: center;
+        margin-left: -90px;
+    }
+
+    .navbar-toggler 
+    {
+        margin-right: 70px;
+    }
+}
+
+
+

@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" 
+    rel="stylesheet" 
+    integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" 
+    crossorigin="anonymous">
+
+    <link rel="stylesheet" href="./custom.css">
+</head>
+<body>
+    <div class="main" id="home">
+
+        <div id="navigationBar">
+    <nav class="navbar  fixed-top">
+  <div class="container-fluid">
+    <img src="./images/Logo.JPG" alt="Logo">
+    <button class="navbar-toggler" type="button" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNavbar" aria-controls="offcanvasNavbar" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="offcanvas offcanvas-end" tabindex="-1" id="offcanvasNavbar" aria-labelledby="offcanvasNavbarLabel">
+      <div class="offcanvas-header">
+        <h5 class="offcanvas-title" id="offcanvasNavbarLabel">Menu Bar</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+      </div>
+      <div class="offcanvas-body">
+        <ul class="navbar-nav justify-content-end flex-grow-1 pe-3">
+          <li class="nav-item">
+            <a class="nav-link active" aria-current="page" href="#">Home</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#">Link</a>
+          </li>
+        </ul>
+        </div>
+    </div>
+  </div>
+</nav>
+
+<div class="text">
+    <h1 class="navText">The Art of Arrival</h1>
+    <h4 class="navText2">Home to those who have truly<br/>
+        arrived in life
+    </h4>
+</div>
+  </div>
+
+  <div class="paragraphs1">
+
+    <h2>An Ode to the Artistry of life</h2>
+    <p>Para</p>
+    <p class="para2">Make yourself at home</p>
+  </div>
+
+    <div class="hero-wrapper">
+  <div class="absolute-block">
+
+    <div class="container" id="amenities">
+  <div class="row">
+    <div class="col">
+      <h2>Amenities</h2>
+      <p>Explore the joy of Luxe life</p>
+      <p>Para</p>
+
+      <div class="amenitiesButtons gap-4">
+        <button class="amenitiesButtonsR active" id="relax" data-target="relax">Relax</button>
+      <button class="amenitiesButtonsR" id="recharge" data-target="recharge">Recharge</button>
+      <button class="amenitiesButtonsR" id="reconnect" data-target="reconnect">Reconnect</button>
+      </div>
+
+      <div id="amenitiesList"></div>
+    </div>
+
+    <div class="col">
+      <div id="amenitiesImages" class=""></div>
+    </div>
+  </div>
+</div>
+    </div>
+</div>
+
+
+<div class="slider-section" id="clubhouse">
+  <div class="container text-center">
+    <h2 class="heading">A peek into Assetz Miru & Miyo</h2>
+    
+    <div class="custom-slider-window">
+      <div class="custom-slide active">
+        <img src="./images/sliderImage1.png" alt="The Arrival Experience" class="img-fluid rounded-4">
+        <div class="slide-caption mt-3">
+          
+        </div>
+      </div>
+
+      <div class="custom-slide">
+        <img src="./images/sliderImage2.png" alt="The Clubhouse" class="img-fluid rounded-4">
+        <div class="slide-caption mt-3">
+          
+        </div>
+      </div>
+
+      <div class="custom-slide">
+        <img src="./images/sliderImage3.png" alt="Tower Lobbies" class="img-fluid rounded-4">
+        
+      </div>
+
+      <div class="custom-slide">
+        <img src="./images/Image4.JPG" alt="" class="img-fluid rounded-4">
+      
+      </div>
+
+      <div class="custom-slide">
+        <img src="./images/sliderImage5.png" alt="" class="img-fluid rounded-4">
+        
+        </div>
+
+        <div class="custom-slide">
+        <img src="./images/sliderImage6.png" alt="" class="img-fluid rounded-4">
+        
+        </div>
+
+        <div class="custom-slide">
+        <img src="./images/sliderImage7.png" alt="" class="img-fluid rounded-4">
+        
+        </div>
+
+        <div class="custom-slide">
+        <img src="./images/sliderImage8.png" alt="" class="img-fluid rounded-4">
+        
+        </div>
+      </div>
+    </div>
+
+    <div class="d-flex justify-content-center gap-3 mt-4">
+      <button class="btn btn-outline-dark rounded-circle px-3 py-2" id="prevBtn">❮</button>
+      <button class="btn btn-outline-dark rounded-circle px-3 py-2" id="nextBtn">❯</button>
+    </div>
+  </div>
+<div class="divider-line"></div>
+
+
+<div class="accordian" id="specification">
+  <div class="row" id="accordianRow">
+    <div class="col">
+      
+        <h2>Specifications</h2>
+        <img src="./images/Image4.JPG" alt="">
+    </div>
+
+    <div class="col">
+      <div class="accordion" id="accordionExample">
+
+  <div class="accordion-item">
+    <h2 class="accordion-header">
+      <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapseOne" aria-expanded="true" aria-controls="collapseOne">
+        Structure
+      </button>
+    </h2>
+    <div id="collapseOne" class="accordion-collapse collapse show" data-bs-parent="#accordionExample">
+      <div class="accordion-body">
+        <strong>This is the first item’s accordion body.</strong> It is shown by default, until the collapse plugin adds the appropriate classes that we use to style each element. These classes control the overall appearance, as well as the showing and hiding via CSS transitions. You can modify any of this with custom CSS or overriding our default variables. It’s also worth noting that just about any HTML can go within the <code>.accordion-body</code>, though the transition does limit overflow.
+      </div>
+    </div>
+  </div>
+
+  <div class="accordion-item">
+    <h2 class="accordion-header">
+      <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo">
+        Architecture
+      </button>
+    </h2>
+    <div id="collapseTwo" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
+      <div class="accordion-body">
+        <strong>This is the second item’s accordion body.</strong> It is hidden by default, until the collapse plugin adds the appropriate classes that we use to style each element. These classes control the overall appearance, as well as the showing and hiding via CSS transitions. You can modify any of this with custom CSS or overriding our default variables. It’s also worth noting that just about any HTML can go within the <code>.accordion-body</code>, though the transition does limit overflow.
+      </div>
+    </div>
+  </div>
+
+  <div class="accordion-item">
+    <h2 class="accordion-header">
+      <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+       data-bs-target="#collapseThree" aria-expanded="false" aria-controls="collapseThree">
+       Plumbing, electrical & services
+      </button>
+    </h2>
+    <div id="collapseThree" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
+      <div class="accordion-body">
+        <strong>This is the third item’s accordion body.</strong> It is hidden by default, until the collapse plugin adds the appropriate classes that we use to style each element. These classes control the overall appearance, as well as the showing and hiding via CSS transitions. You can modify any of this with custom CSS or overriding our default variables. It’s also worth noting that just about any HTML can go within the <code>.accordion-body</code>, though the transition does limit overflow.
+      </div>
+    </div>
+    
+  </div>
+
+  <div class="accordion-item">
+    <h2 class="accordion-header">
+      <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseFour"
+       aria-expanded="false" aria-controls="collapseFour">
+        Green Features
+      </button>
+    </h2>
+    <div id="collapseFour" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
+      <div class="accordion-body">
+        <strong>This is the third item’s accordion body.</strong> It is hidden by default, until the collapse plugin adds the appropriate classes that we use to style each element. These classes control the overall appearance, as well as the showing and hiding via CSS transitions. You can modify any of this with custom CSS or overriding our default variables. It’s also worth noting that just about any HTML can go within the <code>.accordion-body</code>, though the transition does limit overflow.
+      </div>
+    </div>
+    
+  </div>
+</div>
+    </div>
+  </div>
+</div>
+
+<div class="footer">
+
+    <div class="container ">
+  <div class="row">
+
+    <div class="col">
+     <img src="./images/logoFooter.png" alt="Logo Footer"><br/>
+     <button class="footerButton">Download the e-brochure</button>
+    </div>
+
+    <div class="col">
+      <div class="container ">
+  <div class="row">
+    <div class="col">
+
+        <ul class="list unstyled">
+          <li>
+            <a href="#home">Home</a>
+            <a href="#masterhouse">Master House</a>
+            <a href="#clubhouse">Clubhouse</a>
+          </li>
+        </ul>
+    </div>
+    <div class="col" id>
+        <ul>
+          <li>
+            <a href="#amenities">Amenities</a>
+            <a href="#specification">Specification</a>
+            <a href="#location">Location</a>
+          </li>
+        </ul>
+    </div>
+  </div>
+</div>
+    </div>
+  </div>
+</div>
+
+
+<div class="divider-line"></div>
+
+
+<div class="container" id="location">
+  <div class="row">
+
+    <div class="col">
+     <p>Site Address</p>
+     <p>Para</p>
+    </div>
+
+    <div class="col">
+        <p>Corporate Address</p>
+     <p>Para</p>
+    </div>
+
+    <div class="col">
+        <p>Contact US</p>
+     <p>Para</p>
+    </div>
+
+    <div class="col">
+        <p>Follow us On:</p>
+     <img src="./images/SocialMedia.png" alt="SocialMedia">
+    </div>
+    
+  </div>
+</div>
+
+<div class="divider-line"></div>
+
+
+<div class="footerSection">
+    <p>RERA No</p>
+    <p>Disclaimer</p>
+    <p>Copyright</p>
+</div>
+</div>
+
+        </div>
+        
+</body>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+ integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" 
+ crossorigin="anonymous"></script>
+
+ <script src="./test.js"></script>
+</html>
